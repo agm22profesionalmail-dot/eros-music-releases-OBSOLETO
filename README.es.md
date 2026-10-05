@@ -248,6 +248,10 @@ Desde febrero de 2026, Spotify exige que la cuenta que registra una aplicación 
 
 Aun así, una lista de Spotify pública (o de Apple Music, Deezer, TIDAL, SoundCloud, Bandcamp o Last.fm) sí se puede traer: *Biblioteca → Importar lista*, pegando el enlace, y cada canción se busca y se añade desde YouTube Music. No hace falta cuenta ni inicio de sesión de Spotify — solo que la lista esté marcada como pública.
 
+## Sobre la IA
+
+Parte del código está escrito con ayuda de un asistente de IA, usado como apoyo de programación y mantenimiento. No crea ningún arte, render, banner ni otro recurso, y ninguno está generado con IA.
+
 ## Licencia
 
 ERO'S Music es **freeware**: gratuito, de código cerrado y para uso personal.

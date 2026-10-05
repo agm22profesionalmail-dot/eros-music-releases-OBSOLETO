@@ -248,6 +248,10 @@ Since February 2026, Spotify requires the account that registers an application 
 
 That said, a public Spotify playlist (or one from Apple Music, Deezer, TIDAL, SoundCloud, Bandcamp or Last.fm) can still be brought in: *Library → Import playlist*, paste the link, and every track is matched and added from YouTube Music. No Spotify account or login required — just the playlist set to public first.
 
+## About AI
+
+Parts of the code are written with the help of an AI assistant, used for coding support and maintenance. It does not create any art, renders, banners or any asset, and none of them are AI-generated.
+
 ## License
 
 ERO'S Music is **freeware**: free of charge, closed source, for personal use.
