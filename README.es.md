@@ -250,7 +250,7 @@ Aun así, una lista de Spotify pública (o de Apple Music, Deezer, TIDAL, SoundC
 
 ## Sobre la IA
 
-Parte del código está escrito con ayuda de un asistente de IA, usado como apoyo de programación y mantenimiento. No crea ningún arte, render, banner ni otro recurso, y ninguno está generado con IA.
+Parte del código está escrito con ayuda de un asistente de IA, usado como apoyo de programación y mantenimiento. El asistente también ayuda a publicar actualizaciones en GitHub y a gestionar y administrar el proyecto, porque tengo tendencia a olvidarme de cosas. No crea ningún arte, render, banner ni otro recurso, y ninguno está generado con IA.
 
 ## Licencia
 

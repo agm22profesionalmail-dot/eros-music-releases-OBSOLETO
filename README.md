@@ -250,7 +250,7 @@ That said, a public Spotify playlist (or one from Apple Music, Deezer, TIDAL, So
 
 ## About AI
 
-Parts of the code are written with the help of an AI assistant, used for coding support and maintenance. It does not create any art, renders, banners or any asset, and none of them are AI-generated.
+Parts of the code are written with the help of an AI assistant, used for coding support and maintenance. The assistant also helps with publishing updates on GitHub and with managing and administering the project, because I tend to forget things. It does not create any art, renders, banners or any asset, and none of them are AI-generated.
 
 ## License
 
